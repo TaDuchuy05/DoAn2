@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grabfood.com</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <!-- Container -->
+    <div id="container">
+      <!-- Header -->
+      <div id="header">
+        <div><img style="width: 80%" src="/Ảnh/logo.png" alt="" /></div>
+        <div class="btn_header">
+          <input
+            class="btn_1"
+            type="text"
+            placeholder="  Tìm món ăn hoặc nhà hàng"
+          />
+          <a href="/login/login.html"><button class="btn_2">Đăng nhập / Đăng kí</button></a>
+        </div>
+      </div>
+   <a href="/index1.html">
+        <img
+          style="width: 100%; height: auto; object-fit: cover"
+          src="/Ảnh/header.png"
+          alt=""
+        />
+   </a>
+     <h2>Địa chỉ bạn muốn giao món</h2>
+<input 
+    type="text" 
+    id="diachi" 
+    placeholder="Nhập địa chỉ của bạn"
+>
+<button onclick="xacNhan()">Xác nhận</button>
+
+<p id="ketqua"></p>
+
+
+      <div style="height: 10px"></div>
+      <h3>BỘ SƯU TẬP MÓN ĂN</h3>
+      <div id="bosutap">
+        <div class="item">
+          <a href="/index3.html"
+            ><img
+              style="width: 250px; height: 270px"
+              src="/Ảnh/bst-douong.png"
+              alt=""
+            />
+            <h2 style="text-align: center">Đồ uống</h2></a
+          >
+        </div>
+       <a href="/index6.html">
+          <div>
+            <img
+              style="width: 250px; height: 270px"
+              src="/Ảnh/bst-monaau.png"
+              alt=""
+            />
+            <h2 style="text-align: center">Đồ Ăn</h2>
+          </div>
+       </a>
+        <div>
+          <img
+            style="width: 250px; height: 270px"
+            src="/Ảnh/bst-thucannhanh.png"
+            alt=""
+          />
+          <h2 style="text-align: center">Đồ Ăn</h2>
+        </div>
+        <div>
+          <img
+            style="width: 250px; height: 270px"
+            src="/Ảnh/bst-com.png"
+            alt=""
+          />
+          <h2 style="text-align: center">Đồ Ăn</h2>
+        </div>
+      </div>
+      <h3>QUÁN NGON QUANH ĐÂY</h3>
+      <div id="bosutap1">
+        <div>
+        <a href="/index2.html">
+            <img src="/Ảnh/bunthitnuong.png" alt="" />
+            <div>
+              <h4>
+                BÚN THỊT NƯỚNG XUÂN MAI-BÚN MẮM VÀ ĂN VẶT-CHỢ BẾN THÀNH <br /><b
+                  style="font-size: smaller"
+                  >Sạp 1066/1090 Chợ Bến Thành, Lê Lợi, ... <br />
+                  ⭐ 4,2 (29)</b
+                >
+              </h4>
+            </a>
+          </div>
+        </div>
+        <div>
+   <a href="/index2.html">
+            <img src="/Ảnh/hutieu.png" alt="" />
+            <div>
+              <h4>
+                Hủ Tiếu Mai Đào - Chợ Bến Thành <br />
+                <b>Chợ Bến Thành - Sạp 1158, Phan Chu ... (Đóng cửa)</b>
+              </h4>
+   </a>
+          </div>
+        </div>
+        <div>
+<a href="/index2.html">
+            <img src="/Ảnh/banhcuon.png" alt="" />
+            <h4>
+              Pin Wei - Bánh Cuốn Tươi - Phan Bội Châu <br /><b
+                >14 Phan Bội Châu, Phường Bến Thành, ...</b
+              >
+            </h4>
+</a>
+        </div>
+        <div>
+<a href="/index2.html">
+            <img src="/Ảnh/banhngot.png" alt="" />
+            <h4>
+              Trà Sữa, Sinh Tố & Bánh Ngọt Dung - Lê Thánh Tôn <br /><b
+                >195 - 197 Lê Thánh Tôn, Phường Bến T... <br />
+                ⭐ 5 (18)</b
+              >
+            </h4>
+</a>
+        </div>
+        <div>
+          <img src="/Ảnh/banhmi.png" alt="" />
+          <h4>
+            Bánh Mì Mẹ Ỉn - Lê Thánh Tôn <br /><b
+              >136/13 Đường Lê Thánh Tôn, Bến Thành</b
+            >
+          </h4>
+        </div>
+        <div>
+          <img src="/Ảnh/bunchagio.png" alt="" />
+          <h4>
+            Hải Đăng Quán - Bún Chả Giò, Phở Gà & Bánh Canh Chả Cá <br /><b
+              >136/22 Lê Thánh Tôn, Phường Bến Thành</b
+            >
+          </h4>
+        </div>
+        <div>
+          <img src="/Ảnh/comtam.png" alt="" />
+          <h4>
+            Cơm Tấm Mai Sài Gòn - Thủ Khoa Huân <br /><b
+              >24/12 Thủ Khoa Huân, Phường Bến Thành <br />
+              ⭐ 4,9 (297)</b
+            >
+          </h4>
+        </div>
+        <div>
+          <img src="/Ảnh/chechuoinuong.png" alt="" />
+          <h4>
+            Chè Chuối Nướng Nước Cốt Dừa - Lê Thánh Tôn <br /><b
+              >165-167 Lê Thánh Tôn, Phường Bến Thành</b
+            >
+          </h4>
+        </div>
+        <div>
+          <img src="/Ảnh/comgaxoimo.png" alt="" />
+          <h4>
+            Cơm Gà Xối Mỡ Bao Béo - Lê Thánh Tôn <br /><b
+              >240/5A Lê Thánh Tôn, Phường Bến Thành</b
+            >
+          </h4>
+        </div>
+        <div>
+          <img src="/Ảnh/vitquay.png" alt="" />
+          <h4>
+            得福烧腊 Thịt Quay Đắc Phúc - Trương Định <br /><b
+              >4 Trương Định, Phường Bến Thành</b
+            >
+          </h4>
+        </div>
+        <div>
+          <img src="/Ảnh/coffe.png" alt="" />
+          <h4>
+            Maan + Coffee & Tea - Trương Định <br /><b
+              >10 Trương Định, Phường Bến Thành</b
+            >
+          </h4>
+        </div>
+        <div>
+          <img src="/Ảnh/nuocepduahau.png" alt="" />
+          <h4>
+            Louis Top Juice - Nước Ép - Trà & Sữa Hạt - Lê Thánh Tôn <br /><b
+              >252 Đường Lê Thánh Tôn, Phường Bến Thành</b
+            >
+          </h4>
+        </div>
+      </div>
+      <a href="/index1.html"><button style="margin-left: 450px;background-color: bisque ;border: none;">Xem thêm</button></a>
+      <!-- Footer -->
+      <hr />
+      <img style="width: 200px" src="/Ảnh/logo.png" alt="" />
+      <div id="footer">
+        <div>
+          <a href="">Về grabfood</a> <br />
+          <a href="">Tin tức</a> <br />
+          <a href="">Đăng ký làm nhà hàng</a> <br />
+          <a href="">Trở thành tài xế beefood</a>
+        </div>
+        <div>
+          <span>Hotline : 1900232345</span>
+          <span>Email:hotro@grab.com.vn</span> <br />
+          <span>Câu hỏi thường gặp</span>
+        </div>
+        <div>
+          <div><span>Kết nối với chúng tôi</span></div>
+          <div style="display: flex">
+            <div><img class="ketnoi" src="/Ảnh/facebook.png" alt="" /></div>
+            <div><img class="ketnoi" src="/Ảnh/insta.png" alt="" /></div>
+            <div><img class="ketnoi" src="/Ảnh/youtube.png" alt="" /></div>
+          </div>
+        </div>
+        <div>
+          <span>Quét mã để tải ứng dụng</span>
+          <img src="/Ảnh/qrbe.png" alt="" />
+        </div>
+        <hr />
+      </div>
+      <hr />
+      <h3>CÔNG TY CỔ PHẦN GRAB GROUP</h3>
+      <div style="display: flex">
+        <div>
+          <span style="font-size: small"
+            >Giấy chứng nhận ĐKDN: 0108269207. Cấp lần đầu: 11/5/2018. Cơ quan
+            cấp: do Sở Kế Hoạch và Đầu tư Thành Phố Hà Nội. Đăng ký thay đổi lần
+            9: 08/09/2021. Cơ quan cấp: Sở Kế Hoạch và Đầu tư Thành Phố Hồ Chí
+            Minh. <br />
+            Giấy phép kinh doanh vận tải bằng xe ô tô cấp lần đầu: số 7942, ngày
+            01/11/2018; Cấp lần thứ 5: số 10352, ngày 07/06/2021 bởi Sở Giao
+            Thông Vận Tải Thành Phố Hồ Chí Minh. Địa chỉ trụ sở chính: Tầng 16,
+            Tòa Nhà Sai Gon Tower, 29 Lê Duẩn, Phường Sài Gòn, Thành phố Hồ Chí
+            Minh, Việt Nam. <br />
+            Đại diện công ty: Bà Vũ Hoàng Yến. Chức vụ: Tổng Giám Đốc.</span
+          >
+        </div>
+        <div><img src="/Ảnh/bôcngthuong.png" alt="" /></div>
+      </div>
+      <!-- End footer -->
+    </div>
+    <!-- End Container -->
+    <!-- Ionicons -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script>
+function xacNhan() {
+    var diaChi = document.getElementById("diachi").value;
+
+    if (diaChi == "") {
+        alert("Vui lòng nhập địa chỉ giao hàng");
+    } else {
+        document.getElementById("ketqua").innerText =
+            "Địa chỉ giao hàng của bạn: " + diaChi;
+    }
+}
+</script>
+
+  </body>
+</html>

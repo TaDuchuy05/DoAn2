@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e8f5e9;
+    margin: 0;
+    padding: 20px;
+}
+
+/* TIÊU ĐỀ */
+.tieu-de {
+    background: #00b14f;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.nut {
+    background: white;
+    color: #00b14f;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+/* FORM + BẢNG */
+.khung-form, .khung-bang {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+/* FORM */
+form {
+    display: grid;
+    gap: 10px;
+}
+
+input, textarea, select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.nut-form button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background: #00b14f;
+    color: white;
+}
+
+.huy {
+    background: gray;
+}
+
+/* BẢNG */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+}
+
+.anh {
+    width: 60px;
+}
+
+.sua {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+.xoa {
+    background: red;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+}

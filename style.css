@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    position: 0px;
+    margin: 0px;
+  }
+
+
+  html {
+    font-family: Arial, Helvetica, sans-serif;
+}
+ .abc {
+  border-top: 1px solid red; width: 100%;
+  padding: 10px;text-align: right;
+ }
+ .abc button {
+   border: none;
+   background-color:orange;
+   line-height: 35px;
+   color: white;
+ }
+ .abc:hover button {
+   cursor: pointer;
+ }
+
+ .form-nhap {
+   padding: 20px;
+ }
+ .form-nhap input {
+   width: 100%;
+   line-height: 30px;
+ }
+
+ .form-nhap select {
+  width: 100%;
+  padding: 8px;
+}
+
+.from-thanhtoan {
+  padding: 20px;
+}
+.thanhtoan {
+  margin-top: 10px;
+  border-bottom: 1px solid red;
+}
+.thanhtoan:last-child {
+  border: none;
+}
+
+.from-thanhtoan button {
+  border: none;
+   background-color:orange;
+   line-height: 35px;
+   color: white;
+   cursor: pointer;
+}
+.hover {
+  background-color:#ff6680;
+  color: #000;
+  border: none;
+  width: 200px;
+  height: 40px;
+  font-size:large;
+}
+.hover:hover {
+  background-color: aqua;
+  color: white;
+}
+--------------------------
+
+.qty-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: center;
+}
+
+.btn-qty {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-qty:hover {
+  background: linear-gradient(135deg, #ff5722, #e91e63);
+  transform: scale(1.1);
+}
+
+.btn-qty:active {
+  transform: scale(0.95);
+}
+
+.qty-input {
+  width: 40px;
+  height: 32px;
+  text-align: center;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-weight: bold;
+  outline: none;
+}

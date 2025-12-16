@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="index2.css" />
+  </head>
+  <body>
+    <!-- Container -->
+    <div id="container">
+      <!-- Header -->
+      <div id="header">
+        <div><img style="width: 80%" src="/Ảnh/logo.png" alt="" /></div>
+        <div class="btn_header">
+          <input
+            class="btn_1"
+            type="text"
+            placeholder="  Tìm món ăn hoặc nhà hàng"
+          />
+          <button class="btn_2">Đăng nhập / Đăng kí</button>
+          <a href="/cart.html"> <button class="btn_2">Giỏ hàng</button></a>
+        </div>
+      </div>
+      <img
+        style="width: 100%; height: auto; object-fit: cover"
+        src="/Ảnh/header.png"
+        alt=""
+      />
+      <h2 style="font-family: Arial, Helvetica, sans-serif">
+        Địa chỉ bạn muốn giao món
+      </h2>
+      <input
+        style="
+          width: 400px;
+          height: 30px;
+          border-radius: 10px;
+          box-shadow: 10px;
+        "
+        type="text"
+        placeholder="Nhập địa chỉ của bạn"
+      />
+      <div>
+        <div>
+          <h2>Tất cả các món ăn</h2>
+        </div>
+        <div class="monan">
+          <div class="a">
+            <img style="height: 150px;" class="anh" src="/Ảnh/pizza.png" alt="" />
+
+            <h3 class="food-title">Pizza</h3>
+
+            <div>
+              <span>50.000đ</span>
+              <button class="themgio"
+                onclick="addToCart({id:'010', image:'/Ảnh/pizza.png', price:50000, name:'Pizza'})"
+              >
+                Thêm vào giỏ
+              </button>
+            </div>
+          </div>
+          <div class="a">
+            <img class="anh" src="/Ảnh/hacao.png" alt="" />
+            <h4>Há Cảo</h4>
+            <div>
+              <span>50.000đ</span>
+              <button  class="themgio"
+                onclick="addToCart({id:'011', image:'/Ảnh/hacao.png', price:50000, name:'Há Cảo'})"
+              >
+                Thêm vào giỏ
+              </button>
+            </div>
+          </div>
+          <div class="a">
+            <img class="anh" src="/Ảnh/pizzaroma.png" alt="" />
+
+            <h4>Pizza Roma</h4>
+            <div>
+              <span>50.000đ</span>
+              <button  class="themgio"
+                onclick="addToCart({id:'012', image:'/Ảnh/pizzaroma.png', price:50000, name:'Pizza Roma'})"
+              >
+                Thêm vào giỏ
+              </button>
+            </div>
+          </div>
+          <div class="a">
+            <img class="anh" src="/Ảnh/Gachien.png" alt="" />
+
+            <h4>Gà Chiên KFC</h4>
+            <div>
+              <span>50.000đ</span>
+              <button  class="themgio"
+                onclick="addToCart({id:'013', image:'/Ảnh/Gachien.png', price:50000, name:'Gà chiên KFC'})"
+              >
+                Thêm vào giỏ
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div>
+          <br />
+          <br />
+             </div>
+        <div class="monan">
+          <div class="a">
+            <img style="height: 150px;" class="anh" src="/Ảnh/pizza.png" alt="" />
+
+            <h3 class="food-title">Pizza</h3>
+
+            <div>
+              <span>50.000đ</span>
+              <button class="themgio"
+                onclick="addToCart({id:'010', image:'/Ảnh/pizza.png', price:50000, name:'Pizza'})"
+              >
+                Thêm vào giỏ
+              </button>
+            </div>
+          </div>
+          <div class="a">
+            <img class="anh" src="/Ảnh/hacao.png" alt="" />
+            <h4>Há Cảo</h4>
+            <div>
+              <span>50.000đ</span>
+              <button  class="themgio"
+                onclick="addToCart({id:'011', image:'/Ảnh/hacao.png', price:50000, name:'Há Cảo'})"
+              >
+                Thêm vào giỏ
+              </button>
+            </div>
+          </div>
+          <div class="a">
+            <img class="anh" src="/Ảnh/pizzaroma.png" alt="" />
+
+            <h4>Pizza Roma</h4>
+            <div>
+              <span>50.000đ</span>
+              <button  class="themgio"
+                onclick="addToCart({id:'012', image:'/Ảnh/pizzaroma.png', price:50000, name:'Pizza Roma'})"
+              >
+                Thêm vào giỏ
+              </button>
+            </div>
+          </div>
+          <div class="a">
+            <img class="anh" src="/Ảnh/Gachien.png" alt="" />
+
+            <h4>Gà Chiên KFC</h4>
+            <div>
+              <span>50.000đ</span>
+              <button  class="themgio"
+                onclick="addToCart({id:'013', image:'/Ảnh/Gachien.png', price:50000, name:'Gà chiên KFC'})"
+              >
+                Thêm vào giỏ
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div>
+      <div>
+      <hr />
+      <img style="width: 200px" src="/Ảnh/logo.png" alt="" />
+      <div id="footer">
+        <div>
+          <a href="">Về grabfood</a> <br />
+          <a href="">Tin tức</a> <br />
+          <a href="">Đăng ký làm nhà hàng</a> <br />
+          <a href="">Trở thành tài xế grabfood</a>
+        </div>
+        <div>
+          <span>Hotline : 1900232345</span>
+          <span>Email:hotro@grab.com.vn</span> <br />
+          <span>Câu hỏi thường gặp</span>
+        </div>
+        <div>
+          <div><span>Kết nối với chúng tôi</span></div>
+          <div style="display: flex">
+            <div><img class="ketnoi" src="/Ảnh/facebook.png" alt="" /></div>
+            <div><img class="ketnoi" src="/Ảnh/insta.png" alt="" /></div>
+            <div><img class="ketnoi" src="/Ảnh/youtube.png" alt="" /></div>
+          </div>
+        </div>
+        <div>
+          <span>Quét mã để tải ứng dụng</span>
+          <img src="/Ảnh/qrbe.png" alt="" />
+        </div>
+        <hr />
+      </div>
+      <hr />
+      <h3>CÔNG TY CỔ PHẦN GRAB GROUP</h3>
+      <div style="display: flex">
+        <div>
+          <span style="font-size: small"
+            >Giấy chứng nhận ĐKDN: 0108269207. Cấp lần đầu: 11/5/2018. Cơ quan
+            cấp: do Sở Kế Hoạch và Đầu tư Thành Phố Hà Nội. Đăng ký thay đổi lần
+            9: 08/09/2021. Cơ quan cấp: Sở Kế Hoạch và Đầu tư Thành Phố Hồ Chí
+            Minh. <br />
+            Giấy phép kinh doanh vận tải bằng xe ô tô cấp lần đầu: số 7942, ngày
+            01/11/2018; Cấp lần thứ 5: số 10352, ngày 07/06/2021 bởi Sở Giao
+            Thông Vận Tải Thành Phố Hồ Chí Minh. Địa chỉ trụ sở chính: Tầng 16,
+            Tòa Nhà Sai Gon Tower, 29 Lê Duẩn, Phường Sài Gòn, Thành phố Hồ Chí
+            Minh, Việt Nam. <br />
+            Đại diện công ty: Bà Vũ Hoàng Yến. Chức vụ: Tổng Giám Đốc.</span
+          >
+        </div>
+        <div><img src="/Ảnh/bôcngthuong.png" alt="" /></div>
+      </div>
+      <!-- End footer -->
+    </div>
+    <!-- End Container -->
+    <!-- Ionicons -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script>
+      function addToCart(item) {
+        debugger;
+        item.quantity = 1;
+        console.log(item.quantity);
+        var list;
+        if (localStorage.getItem("cart") == null) {
+          list = [item];
+        } else {
+          list = JSON.parse(localStorage.getItem("cart")) || [];
+          let ok = true;
+          for (let x of list) {
+            if (x.id == item.id) {
+              x.quantity += 1;
+              ok = false;
+              break;
+            }
+          }
+          if (ok) {
+            list.push(item);
+          }
+        }
+        localStorage.setItem("cart", JSON.stringify(list));
+        alert("Đã thêm giỏ hàng thành công");
+      }
+    </script>
+  </body>
+</html>

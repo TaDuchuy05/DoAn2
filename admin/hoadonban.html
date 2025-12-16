@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Hóa Đơn GrabFood</title>
+  <link rel="stylesheet" href="hoadon.css">
+</head>
+<body>
+
+  <!-- TIÊU ĐỀ -->
+  <div class="tieu-de">
+    <h1>QUẢN LÝ HÓA ĐƠN - GRABFOOD</h1>
+    <a href="/admin/qlgiaodoan.html" class="nut">Thoát</a>
+  </div>
+
+  <!-- FORM -->
+  <div class="khung-form">
+    <h2>Thêm Hóa Đơn</h2>
+
+    <form>
+      <label>Mã hóa đơn:</label>
+      <input type="text" placeholder="VD: HD001">
+
+      <label>Ngày đặt:</label>
+      <input type="date">
+
+      <label>Tên khách hàng:</label>
+      <input type="text" placeholder="VD: Nguyễn Văn A">
+
+      <label>Tổng tiền (VNĐ):</label>
+      <input type="number" placeholder="VD: 120000">
+
+      <label>Trạng thái:</label>
+      <select>
+        <option>Đang giao</option>
+        <option>Đã giao</option>
+        <option>Đã hủy</option>
+      </select>
+
+      <div class="nut-form">
+        <button type="submit">Lưu</button>
+        <button type="reset" class="huy">Hủy</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- BẢNG -->
+  <div class="khung-bang">
+    <h2>Danh Sách Hóa Đơn</h2>
+
+    <table>
+      <tr>
+        <th>Mã</th>
+        <th>Ngày</th>
+        <th>Khách hàng</th>
+        <th>Tổng tiền</th>
+        <th>Trạng thái</th>
+        <th>Hành động</th>
+      </tr>
+
+      <tr>
+        <td>HD001</td>
+        <td>2025-06-10</td>
+        <td>Nguyễn Văn A</td>
+        <td>120,000</td>
+        <td>Đã giao</td>
+        <td>
+          <button class="sua">Sửa</button>
+          <button class="xoa">Xóa</button>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+</body>
+</html>

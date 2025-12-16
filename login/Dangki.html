@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đăng Ký</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="a">
+    <form id="registerForm">
+      <h1 class="heading">Đăng Ký</h1>
+      <div class="form">
+        <input type="text" id="newUsername" class="group" placeholder="Tên đăng nhập" required />
+      </div>
+      <div class="form">
+        <input type="password" id="newPassword" class="group" placeholder="Mật khẩu" required />
+      </div>
+         <div class="form">
+        <input type="password" id="newPassword" class="group" placeholder="Nhập Lại mật khẩu" required />
+      </div>
+      <input type="submit" value="Tạo Tài Khoản" class="submit" />
+      <br /><br />
+      <a class="b" href="login.html">Quay về đăng nhập</a>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById("registerForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const username = document.getElementById("newUsername").value;
+      const password = document.getElementById("newPassword").value;
+
+      // Lưu tài khoản vào localStorage
+      localStorage.setItem("savedUsername", username);
+      localStorage.setItem("savedPassword", password);
+
+      alert("Đăng ký thành công! Bạn sẽ được chuyển sang trang đăng nhập.");
+      window.location.href = "login.html";
+    });
+  </script>
+</body>
+</html>

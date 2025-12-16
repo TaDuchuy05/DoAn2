@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản Lý Danh Mục - GrabFood</title>
+    <link rel="stylesheet" href="danhmuc.css">
+</head>
+<body>
+
+    <!-- TIÊU ĐỀ -->
+    <div class="tieu-de">
+        <h1>QUẢN LÝ DANH MỤC MÓN ĂN - GRABFOOD</h1>
+        <a href="/admin/qlgiaodoan.html" class="nut">Thoát</a>
+    </div>
+
+    <!-- FORM -->
+    <div class="khung-form">
+        <h2>Thêm Danh Mục Món Ăn</h2>
+
+        <form>
+            <label>Mã danh mục:</label>
+            <input type="text" placeholder="VD: DM001">
+
+            <label>Tên danh mục:</label>
+            <input type="text" placeholder="VD: Trà sữa">
+
+            <label>Ảnh danh mục:</label>
+            <input type="file">
+
+            <label>Mô tả:</label>
+            <textarea placeholder="Mô tả ngắn..."></textarea>
+
+            <label>Trạng thái:</label>
+            <select>
+                <option>Còn bán</option>
+                <option>Tạm ngưng</option>
+            </select>
+
+            <div class="nut-form">
+                <button type="submit">Lưu</button>
+                <button type="reset" class="huy">Hủy</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- BẢNG -->
+    <div class="khung-bang">
+        <h2>Danh Sách Danh Mục</h2>
+
+        <table>
+            <tr>
+                <th>Mã</th>
+                <th>Ảnh</th>
+                <th>Tên danh mục</th>
+                <th>Trạng thái</th>
+                <th>Hành động</th>
+            </tr>
+
+            <tr>
+                <td>DM001</td>
+                <td><img src="/Ảnh/bst-com.png" class="anh"></td>
+                <td>Cơm rang</td>
+                <td>Còn bán</td>
+                <td>
+                    <button class="sua">Sửa</button>
+                    <button class="xoa">Xóa</button>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>

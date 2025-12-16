@@ -1,0 +1,224 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* TOÀN TRANG */
+body {
+  background-color: #f0f2f5;
+}
+
+/* KHUNG TỔNG */
+.tong {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* THANH BÊN (SIDEBAR) */
+.than {
+  width: 260px;
+  background: #2d3436;
+  color: white;
+  padding: 20px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* LOGO */
+.logo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.logo img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* MENU CHÍNH */
+ul {
+  list-style: none;
+}
+.menu-link {
+  display: block;
+  padding: 12px 18px;
+  margin-bottom: 10px;
+  color: #ecf0f1;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+.menu-link:hover {
+  background-color: #00cec9;
+  color: white;
+}
+
+/* SUBMENU */
+.menu {
+  position: relative;
+}
+.sub-menu {
+  display: none;
+  padding-left: 10px;
+}
+.menu:hover .sub-menu {
+  display: block;
+}
+.sub-menu li a {
+  display: block;
+  padding: 10px 18px;
+  font-size: 15px;
+  color: #dfe6e9;
+  border-radius: 6px;
+  margin-bottom: 5px;
+}
+.sub-menu li a:hover {
+  background-color: #0984e3;
+  color: white;
+}
+
+/* NÚT ĐĂNG XUẤT */
+.logout {
+  margin-top: auto;
+  text-align: center;
+}
+.logout-btn {
+  background-color: #d63031;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  font-size: 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.logout-btn:hover {
+  background-color: #c0392b;
+}
+.logout-btn a {
+  color: white;
+  text-decoration: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.menu {
+  position: relative;
+}
+
+.sub-menu {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background-color: white;
+  min-width: 160px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  border-radius: 4px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 20px;
+}
+
+.menu:hover .sub-menu {
+  display: block;
+}
+
+.sub-menu li a {
+  display: block;
+  padding: 10px 15px;
+  color: black;
+  text-decoration: none;
+ 
+}
+.sub-menu li a:hover{
+    background-color: pink;
+    color: black;
+}
+
+.trangchu{
+
+  padding: 25px;
+  flex: 1;
+  color: black;
+  min-height: 100vh;
+
+  transition: margin-left 0.3s ease-in-out;
+}
+.tab-content {
+  display: flex;
+margin-top: 150px;
+  align-items: center;     
+  flex-direction: column;
+  height: 100%;
+}
+.tab-content h2 {
+  font-size: 32px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.tab-content p {
+  font-size: 20px;
+  color: #34495e;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.tab-content table {
+  width: 100%;
+  max-width: 600px;
+  border-collapse: collapse;
+  margin: 0 auto 30px;
+  font-size: 18px;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.tab-content table td {
+  padding: 15px 20px;
+  border-bottom: 1px solid #ddd;
+  color: #2d3436;
+}
+
+.tab-content table tr:last-child td {
+  border-bottom: none;
+}
+
+.tab-content table td:first-child {
+  font-weight: bold;
+  color: #2980b9;
+  width: 40%;
+}
+
+#Doimatkhau {
+  display: block;
+  margin: 0 auto;
+  padding: 12px 25px;
+  font-size: 18px;
+  background-color: #2980b9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+#Doimatkhau:hover {
+  background-color: #1c6391;
+}   

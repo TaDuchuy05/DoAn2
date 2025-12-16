@@ -1,0 +1,61 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+/* ô tìm kiếm */
+input {
+    width: 250px;
+    padding: 6px;
+    margin-bottom: 15px;
+}
+
+/* bảng */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #00cfc1;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+/* trạng thái */
+.work {
+    color: green;
+    font-weight: bold;
+}
+
+.locked {
+    color: red;
+    font-weight: bold;
+}
+
+/* nút */
+button {
+    padding: 4px 8px;
+    margin-right: 4px;
+}
+
+.lock {
+    background: red;
+    color: white;
+    border: none;
+}
+
+.open {
+    background: green;
+    color: white;
+    border: none;
+}

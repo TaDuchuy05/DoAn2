@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đăng Nhập</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="a">
+    <form id="loginForm">
+      <h1 class="heading">Đăng Nhập</h1>
+      <div class="form">
+        <input type="text" id="username" class="group" placeholder="Tên đăng nhập" required />
+      </div>
+      <div class="form">
+        <input type="password" id="password" class="group" placeholder="Mật khẩu" required />
+      </div>
+
+      <a class="b" href="/Login/Misslogin.html">Quên mật khẩu?</a>
+
+      <br />
+      <input type="submit" value="Đăng Nhập" class="submit" />
+      <br /><br />
+      <a class="b" href="./DangKi.html">Chưa có tài khoản? Đăng ký</a>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const inputUsername = document.getElementById("username").value;
+      const inputPassword = document.getElementById("password").value;
+
+      // Lấy tài khoản đã đăng ký từ localStorage
+      const savedUsername = localStorage.getItem("savedUsername");
+      const savedPassword = localStorage.getItem("savedPassword");
+
+      // Kiểm tra đăng nhập
+      if (inputUsername === savedUsername && inputPassword === savedPassword) {
+        alert("Đăng nhập thành công!");
+        window.location.href = "/index0.html"; // Chuyển đến trang chính
+      } else {
+        alert("Sai tên đăng nhập hoặc mật khẩu!");
+      }
+    });
+  </script>
+</body>
+</html>

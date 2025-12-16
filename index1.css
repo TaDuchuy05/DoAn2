@@ -1,0 +1,85 @@
+#container{
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+#header{
+    height: 100px;
+    width: 1200px;
+
+    display: flex;
+    
+}
+.btn_header{
+
+    width: 1300px;
+}
+.btn_header input, button{
+    width: 250px;
+    height: 40px;
+    margin-top: 20px;
+}
+.btn_header .btn_1{
+    background-color: rgba(239, 235, 235, 0.825);
+    border-radius: 10px;
+    border: none;
+}
+.btn_header .btn_2{
+    background-color: rgb(10, 255, 116);
+    border-radius: 10px;
+    border: none;
+    
+}
+.btn_1,.btn_2:hover{
+    cursor: pointer;
+}
+.flex{
+    display: flex;
+    margin-left: 200px;
+    gap: 50px;
+}
+
+#footer{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+}
+.ketnoi{
+    width: 50px;
+}
+#bosutap1{
+        display: grid ;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap: 20px;
+}
+
+#bosutap1 img{
+    width: 270px;
+}
+#bosutap1 div:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease; 
+}
+#bosutap1 b{
+    font-size: smaller;
+}
+#diachi {
+    width: 500px;
+    height: 18px;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 12px;
+    border: 2px solid black;
+    display: inline-block;   /* 👈 QUAN TRỌNG */
+    margin-right: 10px;      /* cách nút */
+}
+
+/* Nút xác nhận */
+button {
+    padding: 6px 14px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+}

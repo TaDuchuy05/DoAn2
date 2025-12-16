@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/style.css">
+     <link rel="stylesheet" href="index2.css" />
+
+    <script src="js/script.js"></script>
+</head>
+
+<body>
+     <section>
+        <div >
+      <!-- Container -->
+    <div id="container">
+      <!-- Header -->
+      <div id="header">
+        <div><img style="width: 80%" src="/Ảnh/logo.png" alt="" /></div>
+        <div class="btn_header">
+          <input
+            class="btn_1"
+            type="text"
+            placeholder="  Tìm món ăn hoặc nhà hàng"
+          />
+          <button class="btn_2">Đăng nhập / Đăng kí</button>
+        </div>
+      </div>
+      <img
+        style="width: 100%; height: auto; object-fit: cover"
+        src="/Ảnh/header.png"
+        alt=""
+      />
+      <h2 style="font-family: Arial, Helvetica, sans-serif">
+        Địa chỉ bạn muốn giao món
+      </h2>
+      <input
+        style="
+          width: 400px;
+          height: 30px;
+          border-radius: 10px;
+          box-shadow: 10px;
+        "
+        type="text"
+        placeholder="Nhập địa chỉ của bạn"
+      />
+              
+          </nav>
+          <hr style="opacity: 0.6; width: 1500px; margin-left: 50px;" />
+        </div>
+        <br>
+    </section>
+    <section>
+        <div class="form-nhap">
+            <h1>THÔNG TIN THANH TOÁN</h1>
+            <form>
+                <div class="row" style="margin-top: 5px;">
+                    <div class="col-6 col-s-12">
+                        <label for="txt_hdem">Họ đệm <span id="s_hdem" style="color: red;">*</span> </label><br>
+                        <input id="txt_hdem" type="text">
+                    </div>
+                    <div class="col-6 col-s-12">
+                        <div style="margin-left: 5px;">
+                            <label for="txt_ten">Tên <span id="s_ten" style="color: red;">*</span> </label><br>
+                            <input id="txt_ten" type="text">
+                        </div>
+                    </div>
+                </div>
+                <div class="row" style="margin-top: 5px;">
+                    <div class="col-12 col-s-12">
+                        <label for="slt_qgia">Quốc gia <span id="s_qgia" style="color: red;">*</span> </label><br>
+                        <select id="slt_qgia">
+                            <option value="VN">Việt Nam</option>
+                            <option value="TQ">Trung Quốc</option>
+                            <option value="US">Mỹ</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row" style="margin-top: 5px;">
+                    <div class="col-12 col-s-12">
+                        <label for="txt_dchi">Địa chỉ:</label><br>
+                        <input type="text" id="txt_dchi">
+                    </div>
+                </div>
+                <div class="row" style="margin-top: 5px;">
+                    <div class="col-12 col-s-12">
+                        <label for="txt_email">Email <span style="color: red;" id="s_email"> </span> </label><br>
+                        <input type="text" id="txt_email">
+                    </div>
+                </div>
+
+                <div class="row" style="margin-top: 5px;">
+                    <div class="col-12 col-s-12">
+                        <label for="txt_dienthoai">Số điện thoại <span id="s_dienthoai"> </span></label><br>
+                        <input type="text" id="txt_dienthoai">
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div class="col-4 col-s-12 from-thanhtoan">
+            <h1>ĐƠN HÀNG CỦA BẠN</h1>
+            <div class="row thanhtoan">
+                <div class="col-6 col-s-12" style="text-align: left;">
+                    <label>SẢN PHẨM</label>
+                </div>
+                <div class="col-6 col-s-12" style="text-align: right;">
+                    <label>TỔNG</label>
+                </div>
+            </div>
+            <div id="spham">
+
+            </div>
+            <div class="row thanhtoan">
+                <div class="col-6 col-s-12" style="text-align: left;">
+                    <label>Tổng</label>
+                </div>
+                <div class="col-6 col-s-12" style="text-align: right;">
+                    <label id="tt">0</label>đ
+                </div>
+            </div>
+            <div class="row thanhtoan">
+                <div class="col-12 col-s-12" style="text-align: left;">
+                    <button onclick="DatHang()" alter>ĐẶT HÀNG</button>
+ <script>
+  function DatHang() {
+    alert("Đặt hàng thành công!");
+  }
+</script>
+
+                </div>
+            </div>
+
+        </div>
+</body>
+
+</html>
